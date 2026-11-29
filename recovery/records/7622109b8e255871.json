@@ -1,0 +1,45 @@
+{
+  "key": "/marxhistory",
+  "id": "7622109b8e255871",
+  "captures": [
+    {
+      "timestamp": "20240525072330",
+      "original": "https://52hertzz.com/marxhistory/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "XLFYHP4FD6WDXMX2SYI5OIML7OROP2P2",
+      "length": "12493"
+    },
+    {
+      "timestamp": "20240430115305",
+      "original": "http://52hertzz.com/marxhistory/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "Q2J5AULVZ74CY4JDNUQZYWIEAIH5IDCR",
+      "length": "12180"
+    }
+  ],
+  "status": "recovered",
+  "post": {
+    "title": "فلسفه تاریخ کارل مارکس فایل صوتی",
+    "html": "<div class=\"entry-content clearfix\">\n<p>فلسفه تاریخ جلسه اول از سلسله درسگفتارهای فلسفه‌کاربردی جلسه سی‌ام<br/>\nکارل مارکس چگونه به تاریخ می‌نگریست؟</p>\n<!--[if lt IE 9]><script>document.createElement('audio');</script><![endif]-->\n<audio class=\"wp-audio-shortcode\" controls=\"controls\" id=\"audio-3874-1\" preload=\"none\" style=\"width: 100%;\"><source src=\"https://52hertzz.com/wp-content/uploads/2023/06/فلسفه-تاریخ-آرین-رسولی-ج-یک،-مارکس-.m4a?_=1\" type=\"audio/mpeg\"/><a href=\"https://52hertzz.com/wp-content/uploads/2023/06/فلسفه-تاریخ-آرین-رسولی-ج-یک،-مارکس-.m4a\">https://52hertzz.com/wp-content/uploads/2023/06/فلسفه-تاریخ-آرین-رسولی-ج-یک،-مارکس-.m4a</a></audio>\n<p>مدرس: آرین رسولی پژوهشگر فلسفه </p>\n</div>",
+    "text": "فلسفه تاریخ جلسه اول از سلسله درسگفتارهای فلسفه‌کاربردی جلسه سی‌ام\nکارل مارکس چگونه به تاریخ می‌نگریست؟\nhttps://52hertzz.com/wp-content/uploads/2023/06/فلسفه-تاریخ-آرین-رسولی-ج-یک،-مارکس-.m4a\nمدرس: آرین رسولی پژوهشگر فلسفه",
+    "dates": {
+      "published_time": "2023-06-27T20:47:37+00:00"
+    },
+    "images": [],
+    "featured_image": "https://52hertzz.com/wp-content/uploads/2023/06/AddText_۰۶-۲۶-۰۲.۳۴.۱۴.jpg",
+    "tags": [
+      "درسگفتار فلسفه کاربردی",
+      "فلسفه تاربخ",
+      "فلسفه نظری تاریخ",
+      "کارل مارکس"
+    ],
+    "original": "https://52hertzz.com/marxhistory/",
+    "timestamp": "20240525072330",
+    "source": "https://web.archive.org/web/20240525072330/https://52hertzz.com/marxhistory/",
+    "kind": "post"
+  },
+  "errors": [],
+  "raw": "recovery/raw/7622109b8e255871-20240525072330.html"
+}

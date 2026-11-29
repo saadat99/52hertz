@@ -1,0 +1,47 @@
+{
+  "key": "/boltzmannbrain",
+  "id": "1b280c285dc498b1",
+  "captures": [
+    {
+      "timestamp": "20230310142638",
+      "original": "http://52hertzz.com/boltzmannbrain/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "6KFCF6PFH422XIF6LMTNU5NTCXU54HA2",
+      "length": "14804"
+    },
+    {
+      "timestamp": "20220507090740",
+      "original": "http://52hertzz.com/boltzmannbrain/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "QPYSYCP3JDESAZJF5PABTNLV6LS4NXHQ",
+      "length": "10123"
+    }
+  ],
+  "status": "recovered",
+  "post": {
+    "title": "فایل صوتی: مغز بولتزمن ( بولتسمان )",
+    "html": "<div class=\"entry-content clearfix\">\n<p>مغز بولتزمن (یا بولتسمان) چیست؟</p>\n<p>در این فایل صوتی ( به مدت حدوداً 10 دقیقه ) ایده یا پارادوکس مغز بولتزمن توضیح داده میشود. </p>\n<!--[if lt IE 9]><script>document.createElement('audio');</script><![endif]-->\n<audio class=\"wp-audio-shortcode\" controls=\"controls\" id=\"audio-3651-1\" preload=\"none\" style=\"width: 100%;\"><source src=\"http://52hertzz.com/wp-content/uploads/2022/01/مغز-بولتزمن-آرین-رسولی.mp3?_=1\" type=\"audio/mpeg\"/><a href=\"http://52hertzz.com/wp-content/uploads/2022/01/مغز-بولتزمن-آرین-رسولی.mp3\">http://52hertzz.com/wp-content/uploads/2022/01/مغز-بولتزمن-آرین-رسولی.mp3</a></audio>\n<p>آرین رسولی پژوهشگر کیهانشناسی و فلسفه</p>\n<p>کانال تلگرام @arian_xboy</p>\n<p>اینستاگرام @arianrasouliii</p>\n</div>",
+    "text": "مغز بولتزمن (یا بولتسمان) چیست؟\nدر این فایل صوتی ( به مدت حدوداً 10 دقیقه ) ایده یا پارادوکس مغز بولتزمن توضیح داده میشود.\nhttp://52hertzz.com/wp-content/uploads/2022/01/مغز-بولتزمن-آرین-رسولی.mp3\nآرین رسولی پژوهشگر کیهانشناسی و فلسفه\nکانال تلگرام @arian_xboy\nاینستاگرام @arianrasouliii",
+    "dates": {
+      "published_time": "2022-01-02T16:28:56+00:00"
+    },
+    "images": [],
+    "featured_image": "http://52hertzz.com/wp-content/uploads/2022/01/AddText_۰۱-۰۲-۰۷.۴۳.۲۱.jpg",
+    "tags": [
+      "آرین رسولی",
+      "بولتزمن",
+      "پادکست",
+      "فایل صوتی",
+      "کوانتپوم",
+      "مغز بولتزمن"
+    ],
+    "original": "http://52hertzz.com/boltzmannbrain/",
+    "timestamp": "20230310142638",
+    "source": "https://web.archive.org/web/20230310142638/http://52hertzz.com/boltzmannbrain/",
+    "kind": "post"
+  },
+  "errors": [],
+  "raw": "recovery/raw/1b280c285dc498b1-20230310142638.html"
+}

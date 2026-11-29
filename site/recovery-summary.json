@@ -1,0 +1,17 @@
+{
+  "cutoff": "20260301235959",
+  "candidates": 613,
+  "processed": 613,
+  "recovered_urls": 612,
+  "unique_pages": 610,
+  "unresolved_or_pending": 1,
+  "media": {
+    "saved": 782,
+    "unresolved": 52
+  },
+  "saved_image_references": 706,
+  "saved_audio_references": 76,
+  "generated_at": "2026-11-28T22:30:00.457589+00:00",
+  "unique_image_files": 701,
+  "unique_audio_files": 40
+}

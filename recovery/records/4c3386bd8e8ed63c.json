@@ -1,0 +1,53 @@
+{
+  "key": "/nation_state",
+  "id": "4c3386bd8e8ed63c",
+  "captures": [
+    {
+      "timestamp": "20240525041711",
+      "original": "https://52hertzz.com/nation_state/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "WGRWZFXBYM5O7AA6B6F42AJWAIFHWSRF",
+      "length": "12336"
+    },
+    {
+      "timestamp": "20240509123619",
+      "original": "http://52hertzz.com/nation_state/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "OG336O7UFUFJ7HPARNZW32KPGCYCAIYH",
+      "length": "11769"
+    },
+    {
+      "timestamp": "20230310140657",
+      "original": "http://52hertzz.com/nation_state/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "MTWIUOXD5PPXLUAFYJO7MBTDUQCK35BY",
+      "length": "14800"
+    }
+  ],
+  "status": "recovered",
+  "post": {
+    "title": "دولت-ملت چیست؟(فایل صوتی)",
+    "html": "<div class=\"entry-content clearfix\">\n<p>فایل صوتی “دولت-ملت چیست؟” از درسگفتار فلسفه سیاسی</p>\n<p>آرین رسولی پژوهشگر فلسفه<br/>\n<!--[if lt IE 9]><script>document.createElement('audio');</script><![endif]-->\n<audio class=\"wp-audio-shortcode\" controls=\"controls\" id=\"audio-3838-1\" preload=\"none\" style=\"width: 100%;\"><source src=\"https://52hertzz.com/wp-content/uploads/2022/11/دولت-ملت.mp3?_=1\" type=\"audio/mpeg\"/><a href=\"https://52hertzz.com/wp-content/uploads/2022/11/دولت-ملت.mp3\">https://52hertzz.com/wp-content/uploads/2022/11/دولت-ملت.mp3</a></audio></p>\n</div>",
+    "text": "فایل صوتی “دولت-ملت چیست؟” از درسگفتار فلسفه سیاسی\nآرین رسولی پژوهشگر فلسفه\nhttps://52hertzz.com/wp-content/uploads/2022/11/دولت-ملت.mp3",
+    "dates": {
+      "published_time": "2022-11-30T19:03:42+00:00"
+    },
+    "images": [],
+    "featured_image": "https://52hertzz.com/wp-content/uploads/2022/11/AddText_۱۱-۳۰-۱۰.۲۶.۴۰.jpg",
+    "tags": [
+      "درسگفتار",
+      "دولت-ملت",
+      "فلسفه سیاسی",
+      "فلسفه کاربردی"
+    ],
+    "original": "https://52hertzz.com/nation_state/",
+    "timestamp": "20240525041711",
+    "source": "https://web.archive.org/web/20240525041711/https://52hertzz.com/nation_state/",
+    "kind": "post"
+  },
+  "errors": [],
+  "raw": "recovery/raw/4c3386bd8e8ed63c-20240525041711.html"
+}

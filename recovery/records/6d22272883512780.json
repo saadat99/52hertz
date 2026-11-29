@@ -1,0 +1,21 @@
+{
+  "key": "/sample-page",
+  "id": "6d22272883512780",
+  "captures": [
+    {
+      "timestamp": "20200218090524",
+      "original": "http://52hertzz.com:80/sample-page/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "HXBX5WOPPBGIC6Z2EUOTKLXCJ3EH3CKJ",
+      "length": "4193"
+    }
+  ],
+  "status": "unresolved",
+  "errors": [
+    {
+      "timestamp": "20200218090524",
+      "error": "Not recognized as the Persian blog content"
+    }
+  ]
+}

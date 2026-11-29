@@ -1,0 +1,291 @@
+{
+  "assets": [
+    {
+      "contentType": "",
+      "id": "e756d9bdb11ad12d",
+      "kind": "stylesheet",
+      "name": "reset.css",
+      "path": "C:\\Users\\Venus\\AppData\\Local\\Temp/browser-use/assets/b991e65e-ef1f-476b-86b8-1bc1925b5e7f/e756d9bdb11ad12d.css",
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/themes/hello-elementor/assets/css/reset.css?ver=3.4.4"
+    },
+    {
+      "contentType": "",
+      "id": "eb87c9c3cf37a1f3",
+      "kind": "stylesheet",
+      "name": "theme.css",
+      "path": "C:\\Users\\Venus\\AppData\\Local\\Temp/browser-use/assets/b991e65e-ef1f-476b-86b8-1bc1925b5e7f/eb87c9c3cf37a1f3.css",
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/themes/hello-elementor/assets/css/theme.css?ver=3.4.4"
+    },
+    {
+      "contentType": "",
+      "id": "6a580612276b9b5a",
+      "kind": "stylesheet",
+      "name": "header-footer.css",
+      "path": "C:\\Users\\Venus\\AppData\\Local\\Temp/browser-use/assets/b991e65e-ef1f-476b-86b8-1bc1925b5e7f/6a580612276b9b5a.css",
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/themes/hello-elementor/assets/css/header-footer.css?ver=3.4.4"
+    },
+    {
+      "contentType": "",
+      "id": "fc9d2eecb80b9df8",
+      "kind": "stylesheet",
+      "name": "frontend.min.css",
+      "path": "C:\\Users\\Venus\\AppData\\Local\\Temp/browser-use/assets/b991e65e-ef1f-476b-86b8-1bc1925b5e7f/fc9d2eecb80b9df8.css",
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=3.35.5"
+    },
+    {
+      "contentType": "",
+      "id": "16b4b158732b7550",
+      "kind": "stylesheet",
+      "name": "widget-image-rtl.min.css",
+      "path": "C:\\Users\\Venus\\AppData\\Local\\Temp/browser-use/assets/b991e65e-ef1f-476b-86b8-1bc1925b5e7f/16b4b158732b7550.css",
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/plugins/elementor/assets/css/widget-image-rtl.min.css?ver=3.35.5"
+    },
+    {
+      "contentType": "",
+      "id": "13e218803f0a42ff",
+      "kind": "stylesheet",
+      "name": "e-animation-shrink.min.css",
+      "path": "C:\\Users\\Venus\\AppData\\Local\\Temp/browser-use/assets/b991e65e-ef1f-476b-86b8-1bc1925b5e7f/13e218803f0a42ff.css",
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/plugins/elementor/assets/lib/animations/styles/e-animation-shrink.min.css?ver=3.35.5"
+    },
+    {
+      "contentType": "",
+      "id": "46bd610e8d85abee",
+      "kind": "stylesheet",
+      "name": "widget-social-icons-rtl.min.css",
+      "path": "C:\\Users\\Venus\\AppData\\Local\\Temp/browser-use/assets/b991e65e-ef1f-476b-86b8-1bc1925b5e7f/46bd610e8d85abee.css",
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/plugins/elementor/assets/css/widget-social-icons-rtl.min.css?ver=3.35.5"
+    },
+    {
+      "contentType": "",
+      "id": "17444ba24d7f001c",
+      "kind": "stylesheet",
+      "name": "apple-webkit.min.css",
+      "path": "C:\\Users\\Venus\\AppData\\Local\\Temp/browser-use/assets/b991e65e-ef1f-476b-86b8-1bc1925b5e7f/17444ba24d7f001c.css",
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/plugins/elementor/assets/css/conditionals/apple-webkit.min.css?ver=3.35.5"
+    },
+    {
+      "contentType": "",
+      "id": "1535d17165c0020a",
+      "kind": "stylesheet",
+      "name": "ep-font.rtl.css",
+      "path": "C:\\Users\\Venus\\AppData\\Local\\Temp/browser-use/assets/b991e65e-ef1f-476b-86b8-1bc1925b5e7f/1535d17165c0020a.css",
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/plugins/bdthemes-element-pack/assets/css/ep-font.rtl.css?ver=8.5.1"
+    },
+    {
+      "contentType": "",
+      "id": "66488d324958a147",
+      "kind": "stylesheet",
+      "name": "bdt-uikit.rtl.css",
+      "path": "C:\\Users\\Venus\\AppData\\Local\\Temp/browser-use/assets/b991e65e-ef1f-476b-86b8-1bc1925b5e7f/66488d324958a147.css",
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/plugins/bdthemes-element-pack/assets/css/bdt-uikit.rtl.css?ver=3.21.7"
+    },
+    {
+      "contentType": "",
+      "id": "571786317c6ea052",
+      "kind": "stylesheet",
+      "name": "ep-helper.rtl.css",
+      "path": "C:\\Users\\Venus\\AppData\\Local\\Temp/browser-use/assets/b991e65e-ef1f-476b-86b8-1bc1925b5e7f/571786317c6ea052.css",
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/plugins/bdthemes-element-pack/assets/css/ep-helper.rtl.css?ver=8.5.1"
+    },
+    {
+      "contentType": "",
+      "id": "b0dd08f982358cac",
+      "kind": "stylesheet",
+      "name": "ep-search.rtl.css",
+      "path": "C:\\Users\\Venus\\AppData\\Local\\Temp/browser-use/assets/b991e65e-ef1f-476b-86b8-1bc1925b5e7f/b0dd08f982358cac.css",
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/plugins/bdthemes-element-pack/assets/css/ep-search.rtl.css?ver=8.5.1"
+    },
+    {
+      "contentType": "",
+      "id": "edb25922cf2d4e17",
+      "kind": "stylesheet",
+      "name": "widget-nav-menu-rtl.min.css",
+      "path": "C:\\Users\\Venus\\AppData\\Local\\Temp/browser-use/assets/b991e65e-ef1f-476b-86b8-1bc1925b5e7f/edb25922cf2d4e17.css",
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/plugins/elementor-pro3.20.2/assets/css/widget-nav-menu-rtl.min.css?ver=3.34.0"
+    },
+    {
+      "contentType": "",
+      "id": "17dd2bb813e54392",
+      "kind": "stylesheet",
+      "name": "sticky.min.css",
+      "path": "C:\\Users\\Venus\\AppData\\Local\\Temp/browser-use/assets/b991e65e-ef1f-476b-86b8-1bc1925b5e7f/17dd2bb813e54392.css",
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/plugins/elementor-pro3.20.2/assets/css/modules/sticky.min.css?ver=3.34.0"
+    },
+    {
+      "contentType": "",
+      "id": "ef7ff25ea4b68400",
+      "kind": "stylesheet",
+      "name": "shapes.min.css",
+      "path": "C:\\Users\\Venus\\AppData\\Local\\Temp/browser-use/assets/b991e65e-ef1f-476b-86b8-1bc1925b5e7f/ef7ff25ea4b68400.css",
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/plugins/elementor/assets/css/conditionals/shapes.min.css?ver=3.35.5"
+    },
+    {
+      "contentType": "",
+      "id": "876809911380b369",
+      "kind": "stylesheet",
+      "name": "elementor-icons.min.css",
+      "path": "C:\\Users\\Venus\\AppData\\Local\\Temp/browser-use/assets/b991e65e-ef1f-476b-86b8-1bc1925b5e7f/876809911380b369.css",
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/plugins/elementor/assets/lib/eicons/css/elementor-icons.min.css?ver=5.47.0"
+    },
+    {
+      "contentType": "",
+      "id": "f2d77b4bb6ea3288",
+      "kind": "stylesheet",
+      "name": "post-4133.css",
+      "path": "C:\\Users\\Venus\\AppData\\Local\\Temp/browser-use/assets/b991e65e-ef1f-476b-86b8-1bc1925b5e7f/f2d77b4bb6ea3288.css",
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/uploads/elementor/css/post-4133.css?ver=1771865654"
+    },
+    {
+      "contentType": "",
+      "id": "bf5321a01fa85a01",
+      "kind": "stylesheet",
+      "name": "widget-heading-rtl.min.css",
+      "path": "C:\\Users\\Venus\\AppData\\Local\\Temp/browser-use/assets/b991e65e-ef1f-476b-86b8-1bc1925b5e7f/bf5321a01fa85a01.css",
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/plugins/elementor/assets/css/widget-heading-rtl.min.css?ver=3.35.5"
+    },
+    {
+      "contentType": "",
+      "id": "2387d4dd728069de",
+      "kind": "stylesheet",
+      "name": "ep-timeline.rtl.css",
+      "path": "C:\\Users\\Venus\\AppData\\Local\\Temp/browser-use/assets/b991e65e-ef1f-476b-86b8-1bc1925b5e7f/2387d4dd728069de.css",
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/plugins/bdthemes-element-pack/assets/css/ep-timeline.rtl.css?ver=8.5.1"
+    },
+    {
+      "contentType": "",
+      "id": "9bff649211e25be2",
+      "kind": "stylesheet",
+      "name": "post-7.css",
+      "path": "C:\\Users\\Venus\\AppData\\Local\\Temp/browser-use/assets/b991e65e-ef1f-476b-86b8-1bc1925b5e7f/9bff649211e25be2.css",
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/uploads/elementor/css/post-7.css?ver=1771865654"
+    },
+    {
+      "contentType": "",
+      "id": "52793ba5b58dd3c4",
+      "kind": "stylesheet",
+      "name": "post-4357.css",
+      "path": "C:\\Users\\Venus\\AppData\\Local\\Temp/browser-use/assets/b991e65e-ef1f-476b-86b8-1bc1925b5e7f/52793ba5b58dd3c4.css",
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/uploads/elementor/css/post-4357.css?ver=1771865654"
+    },
+    {
+      "contentType": "",
+      "id": "ccac6d7194f26140",
+      "kind": "stylesheet",
+      "name": "post-4473.css",
+      "path": "C:\\Users\\Venus\\AppData\\Local\\Temp/browser-use/assets/b991e65e-ef1f-476b-86b8-1bc1925b5e7f/ccac6d7194f26140.css",
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/uploads/elementor/css/post-4473.css?ver=1771865654"
+    },
+    {
+      "contentType": "",
+      "id": "c7245f0e115b1e9b",
+      "kind": "stylesheet",
+      "name": "fontawesome.min.css",
+      "path": "C:\\Users\\Venus\\AppData\\Local\\Temp/browser-use/assets/b991e65e-ef1f-476b-86b8-1bc1925b5e7f/c7245f0e115b1e9b.css",
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/fontawesome.min.css?ver=5.15.3"
+    },
+    {
+      "contentType": "",
+      "id": "b409b579c1dde6b5",
+      "kind": "stylesheet",
+      "name": "brands.min.css",
+      "path": "C:\\Users\\Venus\\AppData\\Local\\Temp/browser-use/assets/b991e65e-ef1f-476b-86b8-1bc1925b5e7f/b409b579c1dde6b5.css",
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/brands.min.css?ver=5.15.3"
+    },
+    {
+      "contentType": "",
+      "id": "901e97e005245e62",
+      "kind": "stylesheet",
+      "name": "solid.min.css",
+      "path": "C:\\Users\\Venus\\AppData\\Local\\Temp/browser-use/assets/b991e65e-ef1f-476b-86b8-1bc1925b5e7f/901e97e005245e62.css",
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/solid.min.css?ver=5.15.3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "b25bd217b564a4ec",
+      "kind": "image",
+      "name": "%D9%84%D9%88%DA%AF%D9%88-%D8%B9%D9%84%D9%85-%D9%88%D9%81%D9%84%D8%B3%D9%81%D9%87-%D8%A2%D8%B1%DB%8C%D9%86-%D8%B1%D8%B3%D9%88%D9%84%DB%8C-removebg-preview.png",
+      "path": "C:\\Users\\Venus\\AppData\\Local\\Temp/browser-use/assets/b991e65e-ef1f-476b-86b8-1bc1925b5e7f/b25bd217b564a4ec.png",
+      "url": "https://web.archive.org/web/20260301201729im_/https://52hertzz.com/wp-content/uploads/2024/05/%D9%84%D9%88%DA%AF%D9%88-%D8%B9%D9%84%D9%85-%D9%88%D9%81%D9%84%D8%B3%D9%81%D9%87-%D8%A2%D8%B1%DB%8C%D9%86-%D8%B1%D8%B3%D9%88%D9%84%DB%8C-removebg-preview.png"
+    },
+    {
+      "contentType": "image/jpeg",
+      "id": "6d277b4cb2630d94",
+      "kind": "image",
+      "name": "%D9%85%D8%B0%D8%A7%DA%A9%D8%B1%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%88-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%AF%D8%B1-%D8%B9%D9%85%D8%A7%D9%86-%D8%A2%D8%B1%DB%8C%D9%86-%D8%B1%D8%B3%D9%88%D9%84%DB%8C-1024x682.jpg",
+      "path": "C:\\Users\\Venus\\AppData\\Local\\Temp/browser-use/assets/b991e65e-ef1f-476b-86b8-1bc1925b5e7f/6d277b4cb2630d94.jpg",
+      "url": "https://web.archive.org/web/20260301201729im_/https://52hertzz.com/wp-content/uploads/2026/02/%D9%85%D8%B0%D8%A7%DA%A9%D8%B1%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%88-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%AF%D8%B1-%D8%B9%D9%85%D8%A7%D9%86-%D8%A2%D8%B1%DB%8C%D9%86-%D8%B1%D8%B3%D9%88%D9%84%DB%8C-1024x682.jpg"
+    },
+    {
+      "contentType": "image/webp",
+      "id": "37401c2b38c3ab84",
+      "kind": "image",
+      "name": "%DA%A9%D9%86%D8%B4_%DA%AF%D8%B1%D8%A7%D9%86-%D9%85%D8%B1%D8%B2%DB%8C-%DB%8C%D8%A7-%DA%A9%D9%86%D8%B4_%DA%AF%D8%B1%D8%A7%D9%86-%D9%81%D8%B1%D8%B6%DB%8C%D8%9F%D8%A2%D8%B1%DB%8C%D9%86-%D8%B1%D8%B3%D9%88%D9%84%DB%8C.webp",
+      "path": "C:\\Users\\Venus\\AppData\\Local\\Temp/browser-use/assets/b991e65e-ef1f-476b-86b8-1bc1925b5e7f/37401c2b38c3ab84.webp",
+      "url": "https://web.archive.org/web/20260301201729im_/https://52hertzz.com/wp-content/uploads/2025/12/%DA%A9%D9%86%D8%B4_%DA%AF%D8%B1%D8%A7%D9%86-%D9%85%D8%B1%D8%B2%DB%8C-%DB%8C%D8%A7-%DA%A9%D9%86%D8%B4_%DA%AF%D8%B1%D8%A7%D9%86-%D9%81%D8%B1%D8%B6%DB%8C%D8%9F%D8%A2%D8%B1%DB%8C%D9%86-%D8%B1%D8%B3%D9%88%D9%84%DB%8C.webp"
+    },
+    {
+      "contentType": "image/webp",
+      "id": "c7784f6d936b110d",
+      "kind": "image",
+      "name": "%D8%A8%D8%A7%D8%B1%D8%A7%D9%86-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%DA%86%DB%8C%D8%B3%D8%AA%D8%9F-52hertzz.webp",
+      "path": "C:\\Users\\Venus\\AppData\\Local\\Temp/browser-use/assets/b991e65e-ef1f-476b-86b8-1bc1925b5e7f/c7784f6d936b110d.webp",
+      "url": "https://web.archive.org/web/20260301201729im_/https://52hertzz.com/wp-content/uploads/2025/12/%D8%A8%D8%A7%D8%B1%D8%A7%D9%86-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%DA%86%DB%8C%D8%B3%D8%AA%D8%9F-52hertzz.webp"
+    },
+    {
+      "contentType": "image/jpeg",
+      "id": "fb48d39f82cd2040",
+      "kind": "image",
+      "name": "AddText_%DB%B1%DB%B1-%DB%B3%DB%B0-%DB%B0%DB%B2.%DB%B2%DB%B4.%DB%B2%DB%B2-737x1024.jpg",
+      "path": "C:\\Users\\Venus\\AppData\\Local\\Temp/browser-use/assets/b991e65e-ef1f-476b-86b8-1bc1925b5e7f/fb48d39f82cd2040.jpg",
+      "url": "https://web.archive.org/web/20260301201729im_/https://52hertzz.com/wp-content/uploads/2025/11/AddText_%DB%B1%DB%B1-%DB%B3%DB%B0-%DB%B0%DB%B2.%DB%B2%DB%B4.%DB%B2%DB%B2-737x1024.jpg"
+    },
+    {
+      "contentType": "image/png",
+      "id": "a1a9fdf236be7d94",
+      "kind": "image",
+      "name": "%D9%84%D9%88%DA%AF%D9%88-%D8%B9%D9%84%D9%85-%D9%88%D9%81%D9%84%D8%B3%D9%81%D9%87-%D8%A2%D8%B1%DB%8C%D9%86-%D8%B1%D8%B3%D9%88%D9%84%DB%8C-removebg-preview-300x300.png",
+      "path": "C:\\Users\\Venus\\AppData\\Local\\Temp/browser-use/assets/b991e65e-ef1f-476b-86b8-1bc1925b5e7f/a1a9fdf236be7d94.png",
+      "url": "https://web.archive.org/web/20260301201729im_/https://52hertzz.com/wp-content/uploads/2024/05/%D9%84%D9%88%DA%AF%D9%88-%D8%B9%D9%84%D9%85-%D9%88%D9%81%D9%84%D8%B3%D9%81%D9%87-%D8%A2%D8%B1%DB%8C%D9%86-%D8%B1%D8%B3%D9%88%D9%84%DB%8C-removebg-preview-300x300.png"
+    },
+    {
+      "contentType": "font/woff2",
+      "id": "1db482d00de1cef8",
+      "kind": "font",
+      "name": "fa-brands-400.woff2",
+      "path": "C:\\Users\\Venus\\AppData\\Local\\Temp/browser-use/assets/b991e65e-ef1f-476b-86b8-1bc1925b5e7f/1db482d00de1cef8.woff2",
+      "url": "https://web.archive.org/web/20260204185944im_/https://52hertzz.com/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.woff2"
+    }
+  ],
+  "directoryPath": "C:\\Users\\Venus\\AppData\\Local\\Temp/browser-use/assets/b991e65e-ef1f-476b-86b8-1bc1925b5e7f",
+  "failures": [
+    {
+      "contentType": null,
+      "id": "279204128806584d",
+      "name": "element-pack.woff2",
+      "reason": "Loaded resource fetch failed: Asset bundling failed; page fetch failed: Browser Use encountered an error interacting with this webpage: Error: Asset request failed with HTTP 404\n    at BX (<anonymous>:1:102)",
+      "url": "https://web.archive.org/web/20260204185929im_/https://52hertzz.com/wp-content/plugins/bdthemes-element-pack/assets/fonts/element-pack.woff2?bhinol"
+    },
+    {
+      "contentType": null,
+      "id": "af1b8df74c6d1a67",
+      "name": "element-pack.ttf",
+      "reason": "Loaded resource fetch failed: Asset bundling failed; page fetch failed: Browser Use encountered an error interacting with this webpage: Error: Asset request failed with HTTP 404\n    at BX (<anonymous>:1:102)",
+      "url": "https://web.archive.org/web/20260204185929im_/https://52hertzz.com/wp-content/plugins/bdthemes-element-pack/assets/fonts/element-pack.ttf?bhinol"
+    },
+    {
+      "contentType": null,
+      "id": "540e025b2bd2fe29",
+      "name": "element-pack.woff",
+      "reason": "Loaded resource fetch failed: Asset bundling failed; page fetch failed: Browser Use encountered an error interacting with this webpage: Error: Asset request failed with HTTP 404\n    at BX (<anonymous>:1:102)",
+      "url": "https://web.archive.org/web/20260204185929im_/https://52hertzz.com/wp-content/plugins/bdthemes-element-pack/assets/fonts/element-pack.woff?bhinol"
+    }
+  ],
+  "manifestPath": "C:\\Users\\Venus\\AppData\\Local\\Temp/browser-use/assets/b991e65e-ef1f-476b-86b8-1bc1925b5e7f/manifest.json",
+  "summary": {
+    "downloadedCount": 32,
+    "elapsedMs": 12324.358600000036,
+    "failedCount": 3,
+    "requestedCount": 35
+  }
+}

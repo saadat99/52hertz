@@ -1,0 +1,69 @@
+{
+  "key": "/tenet",
+  "id": "3064f2840ce1b03d",
+  "captures": [
+    {
+      "timestamp": "20240525042047",
+      "original": "https://52hertzz.com/tenet/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "QNFVZFUSDKQKFRQQH7F6MWMFK5SK2VA5",
+      "length": "13316"
+    },
+    {
+      "timestamp": "20230310142503",
+      "original": "http://52hertzz.com/tenet/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "P7DNLWWFELLPDPHSMBT3LZS5YH2CN6R7",
+      "length": "16565"
+    },
+    {
+      "timestamp": "20220507090020",
+      "original": "http://52hertzz.com/tenet/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "RAWI2LCXFFZMZZJ3OIHEXFXFQEIDVU65",
+      "length": "11736"
+    },
+    {
+      "timestamp": "20211127104645",
+      "original": "http://52hertzz.com/tenet/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "AMSBJ3ID7VE3ZJ4K5YJVXYEBGWCUXSJI",
+      "length": "14023"
+    }
+  ],
+  "status": "recovered",
+  "post": {
+    "title": "نقد و بررسی فیلم TENET (صوتی)",
+    "html": "<div class=\"entry-content clearfix\">\n<!--[if lt IE 9]><script>document.createElement('audio');</script><![endif]-->\n<audio class=\"wp-audio-shortcode\" controls=\"controls\" id=\"audio-3308-1\" preload=\"none\" style=\"width: 100%;\"><source src=\"https://52hertzz.com/wp-content/uploads/2020/12/تحلیل-نکات-علمی-TENET-آرین-رسولی.mp3?_=1\" type=\"audio/mpeg\"/><a href=\"https://52hertzz.com/wp-content/uploads/2020/12/تحلیل-نکات-علمی-TENET-آرین-رسولی.mp3\">https://52hertzz.com/wp-content/uploads/2020/12/تحلیل-نکات-علمی-TENET-آرین-رسولی.mp3</a></audio>\n<p>در این جلسه به تحلیل نکات علمی فیلم TENET نولان پرداخته شده است. </p>\n</div>",
+    "text": "https://52hertzz.com/wp-content/uploads/2020/12/تحلیل-نکات-علمی-TENET-آرین-رسولی.mp3\nدر این جلسه به تحلیل نکات علمی فیلم TENET نولان پرداخته شده است.",
+    "dates": {
+      "published_time": "2020-12-29T12:39:30+00:00"
+    },
+    "images": [],
+    "featured_image": "https://52hertzz.com/wp-content/uploads/2020/12/IMG_۲۰۲۰۱۲۲۹_۱۵۵۶۱۹.jpg",
+    "tags": [
+      "پارادوکس پدربزرگ",
+      "تنت",
+      "شیطانک مکسول",
+      "علیت",
+      "علیت معکوس",
+      "فیزیک کوانتوم",
+      "فیلم",
+      "قانون دوم ترمودینامیک",
+      "کریستوفر نولان",
+      "نقد فیلم",
+      "نولان",
+      "هیلاری پاتنام"
+    ],
+    "original": "https://52hertzz.com/tenet/",
+    "timestamp": "20240525042047",
+    "source": "https://web.archive.org/web/20240525042047/https://52hertzz.com/tenet/",
+    "kind": "post"
+  },
+  "errors": [],
+  "raw": "recovery/raw/3064f2840ce1b03d-20240525042047.html"
+}
