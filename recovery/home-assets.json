@@ -1,0 +1,1227 @@
+{
+  "assets": [
+    {
+      "id": "cb73acba44824b7a",
+      "kind": "script",
+      "name": "athena.js",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "script"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 159,
+          "property": "src"
+        }
+      ],
+      "url": "https://web-static.archive.org/_static/js/athena.js"
+    },
+    {
+      "id": "4f07227fe4acfa17",
+      "kind": "script",
+      "name": "bundle-playback.js",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "script"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 164,
+          "property": "src"
+        }
+      ],
+      "url": "https://web-static.archive.org/_static/js/bundle-playback.js?v=uno-E0Ro"
+    },
+    {
+      "id": "e3adf602307d6bb9",
+      "kind": "script",
+      "name": "wombat.js",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "script"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 166,
+          "property": "src"
+        }
+      ],
+      "url": "https://web-static.archive.org/_static/js/wombat.js?v=o9P2E1FK"
+    },
+    {
+      "id": "ca9b57336ab2d778",
+      "kind": "script",
+      "name": "ruffle.js",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "script"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 171,
+          "property": "src"
+        }
+      ],
+      "url": "https://web-static.archive.org/_static/ruffle/0.7.1/ruffle.js"
+    },
+    {
+      "id": "6f96b0cb339177fb",
+      "kind": "stylesheet",
+      "name": "banner-styles.css",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "link"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 175,
+          "property": "href"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 495,
+          "property": "href"
+        }
+      ],
+      "url": "https://web-static.archive.org/_static/css/banner-styles.css?v=1utQkbB3"
+    },
+    {
+      "id": "264b6770f2240e3f",
+      "kind": "stylesheet",
+      "name": "iconochive.css",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "link"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 177,
+          "property": "href"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 496,
+          "property": "href"
+        }
+      ],
+      "url": "https://web-static.archive.org/_static/css/iconochive.css?v=3PDvdIFv"
+    },
+    {
+      "id": "e756d9bdb11ad12d",
+      "kind": "stylesheet",
+      "name": "reset.css",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "link"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 254,
+          "property": "href"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/themes/hello-elementor/assets/css/reset.css?ver=3.4.4"
+    },
+    {
+      "id": "eb87c9c3cf37a1f3",
+      "kind": "stylesheet",
+      "name": "theme.css",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "link"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 256,
+          "property": "href"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/themes/hello-elementor/assets/css/theme.css?ver=3.4.4"
+    },
+    {
+      "id": "6a580612276b9b5a",
+      "kind": "stylesheet",
+      "name": "header-footer.css",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "link"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 258,
+          "property": "href"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/themes/hello-elementor/assets/css/header-footer.css?ver=3.4.4"
+    },
+    {
+      "id": "fc9d2eecb80b9df8",
+      "kind": "stylesheet",
+      "name": "frontend.min.css",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "link"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 260,
+          "property": "href"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=3.35.5"
+    },
+    {
+      "id": "16b4b158732b7550",
+      "kind": "stylesheet",
+      "name": "widget-image-rtl.min.css",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "link"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 262,
+          "property": "href"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/plugins/elementor/assets/css/widget-image-rtl.min.css?ver=3.35.5"
+    },
+    {
+      "id": "13e218803f0a42ff",
+      "kind": "stylesheet",
+      "name": "e-animation-shrink.min.css",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "link"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 264,
+          "property": "href"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/plugins/elementor/assets/lib/animations/styles/e-animation-shrink.min.css?ver=3.35.5"
+    },
+    {
+      "id": "46bd610e8d85abee",
+      "kind": "stylesheet",
+      "name": "widget-social-icons-rtl.min.css",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "link"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 266,
+          "property": "href"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/plugins/elementor/assets/css/widget-social-icons-rtl.min.css?ver=3.35.5"
+    },
+    {
+      "id": "17444ba24d7f001c",
+      "kind": "stylesheet",
+      "name": "apple-webkit.min.css",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "link"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 268,
+          "property": "href"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/plugins/elementor/assets/css/conditionals/apple-webkit.min.css?ver=3.35.5"
+    },
+    {
+      "id": "1535d17165c0020a",
+      "kind": "stylesheet",
+      "name": "ep-font.rtl.css",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "link"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 270,
+          "property": "href"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/plugins/bdthemes-element-pack/assets/css/ep-font.rtl.css?ver=8.5.1"
+    },
+    {
+      "id": "66488d324958a147",
+      "kind": "stylesheet",
+      "name": "bdt-uikit.rtl.css",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "link"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 272,
+          "property": "href"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/plugins/bdthemes-element-pack/assets/css/bdt-uikit.rtl.css?ver=3.21.7"
+    },
+    {
+      "id": "571786317c6ea052",
+      "kind": "stylesheet",
+      "name": "ep-helper.rtl.css",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "link"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 274,
+          "property": "href"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/plugins/bdthemes-element-pack/assets/css/ep-helper.rtl.css?ver=8.5.1"
+    },
+    {
+      "id": "b0dd08f982358cac",
+      "kind": "stylesheet",
+      "name": "ep-search.rtl.css",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "link"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 276,
+          "property": "href"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/plugins/bdthemes-element-pack/assets/css/ep-search.rtl.css?ver=8.5.1"
+    },
+    {
+      "id": "edb25922cf2d4e17",
+      "kind": "stylesheet",
+      "name": "widget-nav-menu-rtl.min.css",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "link"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 278,
+          "property": "href"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/plugins/elementor-pro3.20.2/assets/css/widget-nav-menu-rtl.min.css?ver=3.34.0"
+    },
+    {
+      "id": "17dd2bb813e54392",
+      "kind": "stylesheet",
+      "name": "sticky.min.css",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "link"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 280,
+          "property": "href"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/plugins/elementor-pro3.20.2/assets/css/modules/sticky.min.css?ver=3.34.0"
+    },
+    {
+      "id": "ef7ff25ea4b68400",
+      "kind": "stylesheet",
+      "name": "shapes.min.css",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "link"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 282,
+          "property": "href"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/plugins/elementor/assets/css/conditionals/shapes.min.css?ver=3.35.5"
+    },
+    {
+      "id": "876809911380b369",
+      "kind": "stylesheet",
+      "name": "elementor-icons.min.css",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "link"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 284,
+          "property": "href"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/plugins/elementor/assets/lib/eicons/css/elementor-icons.min.css?ver=5.47.0"
+    },
+    {
+      "id": "f2d77b4bb6ea3288",
+      "kind": "stylesheet",
+      "name": "post-4133.css",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "link"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 286,
+          "property": "href"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/uploads/elementor/css/post-4133.css?ver=1771865654"
+    },
+    {
+      "id": "bf5321a01fa85a01",
+      "kind": "stylesheet",
+      "name": "widget-heading-rtl.min.css",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "link"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 288,
+          "property": "href"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/plugins/elementor/assets/css/widget-heading-rtl.min.css?ver=3.35.5"
+    },
+    {
+      "id": "2387d4dd728069de",
+      "kind": "stylesheet",
+      "name": "ep-timeline.rtl.css",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "link"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 290,
+          "property": "href"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/plugins/bdthemes-element-pack/assets/css/ep-timeline.rtl.css?ver=8.5.1"
+    },
+    {
+      "id": "9bff649211e25be2",
+      "kind": "stylesheet",
+      "name": "post-7.css",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "link"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 292,
+          "property": "href"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/uploads/elementor/css/post-7.css?ver=1771865654"
+    },
+    {
+      "id": "52793ba5b58dd3c4",
+      "kind": "stylesheet",
+      "name": "post-4357.css",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "link"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 294,
+          "property": "href"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/uploads/elementor/css/post-4357.css?ver=1771865654"
+    },
+    {
+      "id": "ccac6d7194f26140",
+      "kind": "stylesheet",
+      "name": "post-4473.css",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "link"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 296,
+          "property": "href"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/uploads/elementor/css/post-4473.css?ver=1771865654"
+    },
+    {
+      "id": "c7245f0e115b1e9b",
+      "kind": "stylesheet",
+      "name": "fontawesome.min.css",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "link"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 298,
+          "property": "href"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/fontawesome.min.css?ver=5.15.3"
+    },
+    {
+      "id": "b409b579c1dde6b5",
+      "kind": "stylesheet",
+      "name": "brands.min.css",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "link"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 300,
+          "property": "href"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/brands.min.css?ver=5.15.3"
+    },
+    {
+      "id": "901e97e005245e62",
+      "kind": "stylesheet",
+      "name": "solid.min.css",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "link"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 302,
+          "property": "href"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729cs_/https://52hertzz.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/solid.min.css?ver=5.15.3"
+    },
+    {
+      "id": "cbf88b06e3e303b1",
+      "kind": "script",
+      "name": "jquery.min.js",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "script"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 304,
+          "property": "src"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729js_/https://52hertzz.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"
+    },
+    {
+      "id": "3ce6ec006f62dd7d",
+      "kind": "script",
+      "name": "jquery-migrate.min.js",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "script"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 306,
+          "property": "src"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729js_/https://52hertzz.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"
+    },
+    {
+      "id": "8842535a35ce0a71",
+      "kind": "script",
+      "name": "client-locale-loader.js",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "script"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 311,
+          "property": "src"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729js_/https://52hertzz.com/wp-content/plugins/unreal-flipbook-addon-for-visual-composer/assets/js/client-locale-loader.js?ver=1.16.17"
+    },
+    {
+      "id": "79accb3756bc27ac",
+      "kind": "image",
+      "name": "wayback-toolbar-logo-100.png",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "img"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 359,
+          "property": "srcset"
+        }
+      ],
+      "url": "https://web-static.archive.org/_static/images/toolbar/wayback-toolbar-logo-100.png"
+    },
+    {
+      "id": "8f40d6b0a08d2618",
+      "kind": "image",
+      "name": "loading.gif",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "img"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 491,
+          "property": "src"
+        }
+      ],
+      "url": "https://web-static.archive.org/_static/images/loading.gif"
+    },
+    {
+      "id": "b25bd217b564a4ec",
+      "kind": "image",
+      "name": "%D9%84%D9%88%DA%AF%D9%88-%D8%B9%D9%84%D9%85-%D9%88%D9%81%D9%84%D8%B3%D9%81%D9%87-%D8%A2%D8%B1%DB%8C%D9%86-%D8%B1%D8%B3%D9%88%D9%84%DB%8C-removebg-preview.png",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "img"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 67,
+          "property": "src"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 67,
+          "property": "srcset"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 138,
+          "property": "srcset"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729im_/https://52hertzz.com/wp-content/uploads/2024/05/%D9%84%D9%88%DA%AF%D9%88-%D8%B9%D9%84%D9%85-%D9%88%D9%81%D9%84%D8%B3%D9%81%D9%87-%D8%A2%D8%B1%DB%8C%D9%86-%D8%B1%D8%B3%D9%88%D9%84%DB%8C-removebg-preview.png"
+    },
+    {
+      "id": "6d277b4cb2630d94",
+      "kind": "image",
+      "name": "%D9%85%D8%B0%D8%A7%DA%A9%D8%B1%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%88-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%AF%D8%B1-%D8%B9%D9%85%D8%A7%D9%86-%D8%A2%D8%B1%DB%8C%D9%86-%D8%B1%D8%B3%D9%88%D9%84%DB%8C-1024x682.jpg",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "img"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 7,
+          "property": "src"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729im_/https://52hertzz.com/wp-content/uploads/2026/02/%D9%85%D8%B0%D8%A7%DA%A9%D8%B1%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%88-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%AF%D8%B1-%D8%B9%D9%85%D8%A7%D9%86-%D8%A2%D8%B1%DB%8C%D9%86-%D8%B1%D8%B3%D9%88%D9%84%DB%8C-1024x682.jpg"
+    },
+    {
+      "id": "37401c2b38c3ab84",
+      "kind": "image",
+      "name": "%DA%A9%D9%86%D8%B4_%DA%AF%D8%B1%D8%A7%D9%86-%D9%85%D8%B1%D8%B2%DB%8C-%DB%8C%D8%A7-%DA%A9%D9%86%D8%B4_%DA%AF%D8%B1%D8%A7%D9%86-%D9%81%D8%B1%D8%B6%DB%8C%D8%9F%D8%A2%D8%B1%DB%8C%D9%86-%D8%B1%D8%B3%D9%88%D9%84%DB%8C.webp",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "img"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 107,
+          "property": "src"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729im_/https://52hertzz.com/wp-content/uploads/2025/12/%DA%A9%D9%86%D8%B4_%DA%AF%D8%B1%D8%A7%D9%86-%D9%85%D8%B1%D8%B2%DB%8C-%DB%8C%D8%A7-%DA%A9%D9%86%D8%B4_%DA%AF%D8%B1%D8%A7%D9%86-%D9%81%D8%B1%D8%B6%DB%8C%D8%9F%D8%A2%D8%B1%DB%8C%D9%86-%D8%B1%D8%B3%D9%88%D9%84%DB%8C.webp"
+    },
+    {
+      "id": "c7784f6d936b110d",
+      "kind": "image",
+      "name": "%D8%A8%D8%A7%D8%B1%D8%A7%D9%86-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%DA%86%DB%8C%D8%B3%D8%AA%D8%9F-52hertzz.webp",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "img"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 115,
+          "property": "src"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729im_/https://52hertzz.com/wp-content/uploads/2025/12/%D8%A8%D8%A7%D8%B1%D8%A7%D9%86-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%DA%86%DB%8C%D8%B3%D8%AA%D8%9F-52hertzz.webp"
+    },
+    {
+      "id": "fb48d39f82cd2040",
+      "kind": "image",
+      "name": "AddText_%DB%B1%DB%B1-%DB%B3%DB%B0-%DB%B0%DB%B2.%DB%B2%DB%B4.%DB%B2%DB%B2-737x1024.jpg",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "img"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 123,
+          "property": "src"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729im_/https://52hertzz.com/wp-content/uploads/2025/11/AddText_%DB%B1%DB%B1-%DB%B3%DB%B0-%DB%B0%DB%B2.%DB%B2%DB%B4.%DB%B2%DB%B2-737x1024.jpg"
+    },
+    {
+      "id": "a1a9fdf236be7d94",
+      "kind": "image",
+      "name": "%D9%84%D9%88%DA%AF%D9%88-%D8%B9%D9%84%D9%85-%D9%88%D9%81%D9%84%D8%B3%D9%81%D9%87-%D8%A2%D8%B1%DB%8C%D9%86-%D8%B1%D8%B3%D9%88%D9%84%DB%8C-removebg-preview-300x300.png",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "img"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 330,
+          "property": "href"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 332,
+          "property": "href"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 67,
+          "property": "srcset"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 138,
+          "property": "src"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 138,
+          "property": "srcset"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729im_/https://52hertzz.com/wp-content/uploads/2024/05/%D9%84%D9%88%DA%AF%D9%88-%D8%B9%D9%84%D9%85-%D9%88%D9%81%D9%84%D8%B3%D9%81%D9%87-%D8%A2%D8%B1%DB%8C%D9%86-%D8%B1%D8%B3%D9%88%D9%84%DB%8C-removebg-preview-300x300.png"
+    },
+    {
+      "id": "d9f3a6904224ef6b",
+      "kind": "script",
+      "name": "webpack.runtime.min.js",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "script"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 1091,
+          "property": "src"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729js_/https://52hertzz.com/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=3.35.5"
+    },
+    {
+      "id": "54941e7281b2845f",
+      "kind": "script",
+      "name": "frontend-modules.min.js",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "script"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 1093,
+          "property": "src"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729js_/https://52hertzz.com/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=3.35.5"
+    },
+    {
+      "id": "56b24a0a054c980c",
+      "kind": "script",
+      "name": "core.min.js",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "script"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 1095,
+          "property": "src"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729js_/https://52hertzz.com/wp-includes/js/jquery/ui/core.min.js?ver=1.13.3"
+    },
+    {
+      "id": "e63b9fe6ee185c8d",
+      "kind": "script",
+      "name": "frontend.min.js",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "script"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 1100,
+          "property": "src"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729js_/https://52hertzz.com/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=3.35.5"
+    },
+    {
+      "id": "d52732a737b306ed",
+      "kind": "script",
+      "name": "ep-search.min.js",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "script"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 1108,
+          "property": "src"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729js_/https://52hertzz.com/wp-content/plugins/bdthemes-element-pack/assets/js/modules/ep-search.min.js?ver=8.5.1"
+    },
+    {
+      "id": "c0ce4ba700b1dbfa",
+      "kind": "script",
+      "name": "bdt-uikit.min.js",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "script"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 1106,
+          "property": "src"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729js_/https://52hertzz.com/wp-content/plugins/bdthemes-element-pack/assets/js/bdt-uikit.min.js?ver=3.21.7"
+    },
+    {
+      "id": "c8746ee7687cee94",
+      "kind": "script",
+      "name": "jquery.smartmenus.min.js",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "script"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 1110,
+          "property": "src"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729js_/https://52hertzz.com/wp-content/plugins/elementor-pro3.20.2/assets/lib/smartmenus/jquery.smartmenus.min.js?ver=1.2.1"
+    },
+    {
+      "id": "f571ad58b21dabcf",
+      "kind": "script",
+      "name": "jquery.sticky.min.js",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "script"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 1112,
+          "property": "src"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729js_/https://52hertzz.com/wp-content/plugins/elementor-pro3.20.2/assets/lib/sticky/jquery.sticky.min.js?ver=3.34.0"
+    },
+    {
+      "id": "766ee1f0c7d0a699",
+      "kind": "script",
+      "name": "ep-timeline.min.js",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "script"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 1114,
+          "property": "src"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729js_/https://52hertzz.com/wp-content/plugins/bdthemes-element-pack/assets/js/modules/ep-timeline.min.js?ver=8.5.1"
+    },
+    {
+      "id": "668f770356e72cd5",
+      "kind": "script",
+      "name": "timeline.min.js",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "script"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 1116,
+          "property": "src"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729js_/https://52hertzz.com/wp-content/plugins/bdthemes-element-pack/assets/vendor/js/timeline.min.js"
+    },
+    {
+      "id": "76a530d0fb768234",
+      "kind": "script",
+      "name": "helper.min.js",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "script"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 1118,
+          "property": "src"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729js_/https://52hertzz.com/wp-content/plugins/bdthemes-element-pack/assets/js/common/helper.min.js?ver=8.5.1"
+    },
+    {
+      "id": "78877585a09c54d8",
+      "kind": "script",
+      "name": "webpack-pro.runtime.min.js",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "script"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 1120,
+          "property": "src"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729js_/https://52hertzz.com/wp-content/plugins/elementor-pro3.20.2/assets/js/webpack-pro.runtime.min.js?ver=3.34.0"
+    },
+    {
+      "id": "ea6fb0d5fd1f015d",
+      "kind": "script",
+      "name": "hooks.min.js",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "script"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 1122,
+          "property": "src"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729js_/https://52hertzz.com/wp-includes/js/dist/hooks.min.js?ver=dd5603f07f9220ed27f1"
+    },
+    {
+      "id": "369a733a6644f8be",
+      "kind": "script",
+      "name": "i18n.min.js",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "script"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 1124,
+          "property": "src"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729js_/https://52hertzz.com/wp-includes/js/dist/i18n.min.js?ver=c26c3dc7bed366793375"
+    },
+    {
+      "id": "3490d48a1fd44d74",
+      "kind": "script",
+      "name": "frontend.min.js",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "script"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 1132,
+          "property": "src"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729js_/https://52hertzz.com/wp-content/plugins/elementor-pro3.20.2/assets/js/frontend.min.js?ver=3.34.0"
+    },
+    {
+      "id": "9787baedbb49d1de",
+      "kind": "script",
+      "name": "elements-handlers.min.js",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "script"
+        },
+        {
+          "kind": "attribute",
+          "nodeId": 1134,
+          "property": "src"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729js_/https://52hertzz.com/wp-content/plugins/elementor-pro3.20.2/assets/js/elements-handlers.min.js?ver=3.34.0"
+    },
+    {
+      "id": "da9656a916e3c4ed",
+      "kind": "other",
+      "name": "donate.php",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "iframe"
+        }
+      ],
+      "url": "https://archive.org/includes/donate.php?as_page=1&platform=wb&referer=https%3A//web.archive.org/web/20260301201729/https%3A//52hertzz.com/"
+    },
+    {
+      "id": "c4bc22dac70bfba9",
+      "kind": "other",
+      "name": "sparkline",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "xmlhttprequest"
+        }
+      ],
+      "url": "https://web.archive.org/__wb/sparkline?output=json&url=https%3A%2F%2F52hertzz.com%2F&collection=web&nav=20260301201729"
+    },
+    {
+      "id": "dbde10ac56412ad8",
+      "kind": "other",
+      "name": "52hertzz.com",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "xmlhttprequest"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729/http://web.archive.org/screenshot/https://52hertzz.com/"
+    },
+    {
+      "id": "35d9c6def26f261e",
+      "kind": "other",
+      "name": "notices",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "fetch"
+        }
+      ],
+      "url": "https://wayback-api.archive.org/services/context/notices?url=https%3A%2F%2F52hertzz.com%2F&timestamp=20260301201729"
+    },
+    {
+      "id": "1db482d00de1cef8",
+      "kind": "font",
+      "name": "fa-brands-400.woff2",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "css"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260204185944im_/https://52hertzz.com/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.woff2"
+    },
+    {
+      "id": "279204128806584d",
+      "kind": "font",
+      "name": "element-pack.woff2",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "css"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260204185929im_/https://52hertzz.com/wp-content/plugins/bdthemes-element-pack/assets/fonts/element-pack.woff2?bhinol"
+    },
+    {
+      "id": "af1b8df74c6d1a67",
+      "kind": "font",
+      "name": "element-pack.ttf",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "css"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260204185929im_/https://52hertzz.com/wp-content/plugins/bdthemes-element-pack/assets/fonts/element-pack.ttf?bhinol"
+    },
+    {
+      "id": "540e025b2bd2fe29",
+      "kind": "font",
+      "name": "element-pack.woff",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "css"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260204185929im_/https://52hertzz.com/wp-content/plugins/bdthemes-element-pack/assets/fonts/element-pack.woff?bhinol"
+    },
+    {
+      "id": "fe59fc0378813ce8",
+      "kind": "image",
+      "name": "0.gif",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "beacon"
+        }
+      ],
+      "url": "https://athena.archive.org/0.gif?service=wb&server_name=wwwb-app206.us.archive.org&server_ms=335&kind=pageview&timediff=0&locale=en-US&referrer=-&loadtime=6398&nav_to_done_ms=24679&iaprop_fontSize=25.6px&iaprop_devicePixelRatio=1&version=2&count=13"
+    },
+    {
+      "id": "e99bf9f188388ad2",
+      "kind": "script",
+      "name": "section-frontend-handlers.d85ab872da118940910d.bundle.min.js",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "script"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729/https://52hertzz.com/wp-content/plugins/elementor/assets/js/section-frontend-handlers.d85ab872da118940910d.bundle.min.js"
+    },
+    {
+      "id": "75015f68debcd24e",
+      "kind": "script",
+      "name": "shared-frontend-handlers.03caa53373b56d3bab67.bundle.min.js",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "script"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729/https://52hertzz.com/wp-content/plugins/elementor/assets/js/shared-frontend-handlers.03caa53373b56d3bab67.bundle.min.js"
+    },
+    {
+      "id": "d57ca125512e9457",
+      "kind": "script",
+      "name": "nav-menu.8521a0597c50611efdc6.bundle.min.js",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "script"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729/https://52hertzz.com/wp-content/plugins/elementor-pro3.20.2/assets/js/nav-menu.8521a0597c50611efdc6.bundle.min.js"
+    },
+    {
+      "id": "61fb19ea6ef77c46",
+      "kind": "script",
+      "name": "text-editor.45609661e409413f1cef.bundle.min.js",
+      "sources": [
+        {
+          "kind": "resource",
+          "property": "script"
+        }
+      ],
+      "url": "https://web.archive.org/web/20260301201729/https://52hertzz.com/wp-content/plugins/elementor/assets/js/text-editor.45609661e409413f1cef.bundle.min.js"
+    }
+  ],
+  "id": "6b37be05-44ae-4856-8506-b350d323e276",
+  "inlineSvgs": [
+    {
+      "id": "f2ee30360dd6934f",
+      "markup": "<svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\"><circle fill=\"none\" stroke=\"#000\" stroke-width=\"1.1\" cx=\"9\" cy=\"9\" r=\"7\"></circle><path fill=\"none\" stroke=\"#000\" stroke-width=\"1.1\" d=\"M14,14 L18,18 L14,14 Z\"></path></svg>",
+      "name": "svg-1"
+    },
+    {
+      "id": "bd5a4634c84a44a8",
+      "markup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1800 5.8\" preserveAspectRatio=\"none\">\n  <path class=\"elementor-shape-fill\" d=\"M5.4.4l5.4 5.3L16.5.4l5.4 5.3L27.5.4 33 5.7 38.6.4l5.5 5.4h.1L49.9.4l5.4 5.3L60.9.4l5.5 5.3L72 .4l5.5 5.3L83.1.4l5.4 5.3L94.1.4l5.5 5.4h.2l5.6-5.4 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.2l5.6-5.4 5.4 5.3L161 .4l5.4 5.3L172 .4l5.5 5.3 5.6-5.3 5.4 5.3 5.7-5.3 5.4 5.4h.2l5.6-5.4 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.4h.2l5.6-5.4 5.5 5.3L261 .4l5.4 5.3L272 .4l5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.1l5.7-5.4 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.7-5.3 5.4 5.4h.2l5.6-5.4 5.5 5.3L361 .4l5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.1l5.7-5.4 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.1l5.6-5.4 5.5 5.3L461 .4l5.5 5.3 5.6-5.3 5.4 5.3 5.7-5.3 5.4 5.3 5.6-5.3 5.5 5.4h.2l5.6-5.4 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.1L550 .4l5.4 5.3L561 .4l5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.4h.2l5.6-5.4 5.5 5.3 5.6-5.3 5.4 5.3 5.7-5.3 5.4 5.3 5.6-5.3 5.5 5.4h.2L650 .4l5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.4h.2l5.6-5.4 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.4h.2L750 .4l5.5 5.3 5.6-5.3 5.4 5.3 5.7-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.1l5.7-5.4 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.4h.2L850 .4l5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.2l5.6-5.4 5.4 5.3 5.7-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.1l5.7-5.4 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.4h.2l5.6-5.4 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.2l5.6-5.4 5.4 5.3 5.7-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.4h.2l5.6-5.4 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.4h.2l5.6-5.4 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.1l5.7-5.4 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.4h.2l5.6-5.4 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.2l5.6-5.4 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.1l5.7-5.4 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.4h.2l5.6-5.4 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.2l5.6-5.4 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.7-5.3 5.4 5.4h.2l5.6-5.4 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.4h.2l5.6-5.4 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.1l5.6-5.4 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.7-5.3 5.4 5.4h.2l5.6-5.4 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.1l5.7-5.4 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.1l5.6-5.4 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.7-5.3 5.4 5.3 5.6-5.3 5.5 5.4V0H-.2v5.8z\"></path>\n</svg>",
+      "name": "svg-2"
+    },
+    {
+      "id": "eb870e3ac8361826",
+      "markup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1800 5.8\" preserveAspectRatio=\"none\">\n  <path class=\"elementor-shape-fill\" d=\"M5.4.4l5.4 5.3L16.5.4l5.4 5.3L27.5.4 33 5.7 38.6.4l5.5 5.4h.1L49.9.4l5.4 5.3L60.9.4l5.5 5.3L72 .4l5.5 5.3L83.1.4l5.4 5.3L94.1.4l5.5 5.4h.2l5.6-5.4 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.2l5.6-5.4 5.4 5.3L161 .4l5.4 5.3L172 .4l5.5 5.3 5.6-5.3 5.4 5.3 5.7-5.3 5.4 5.4h.2l5.6-5.4 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.4h.2l5.6-5.4 5.5 5.3L261 .4l5.4 5.3L272 .4l5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.1l5.7-5.4 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.7-5.3 5.4 5.4h.2l5.6-5.4 5.5 5.3L361 .4l5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.1l5.7-5.4 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.1l5.6-5.4 5.5 5.3L461 .4l5.5 5.3 5.6-5.3 5.4 5.3 5.7-5.3 5.4 5.3 5.6-5.3 5.5 5.4h.2l5.6-5.4 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.1L550 .4l5.4 5.3L561 .4l5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.4h.2l5.6-5.4 5.5 5.3 5.6-5.3 5.4 5.3 5.7-5.3 5.4 5.3 5.6-5.3 5.5 5.4h.2L650 .4l5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.4h.2l5.6-5.4 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.4h.2L750 .4l5.5 5.3 5.6-5.3 5.4 5.3 5.7-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.1l5.7-5.4 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.4h.2L850 .4l5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.2l5.6-5.4 5.4 5.3 5.7-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.1l5.7-5.4 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.4h.2l5.6-5.4 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.2l5.6-5.4 5.4 5.3 5.7-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.4h.2l5.6-5.4 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.4h.2l5.6-5.4 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.1l5.7-5.4 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.4h.2l5.6-5.4 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.2l5.6-5.4 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.1l5.7-5.4 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.4h.2l5.6-5.4 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.2l5.6-5.4 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.7-5.3 5.4 5.4h.2l5.6-5.4 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.4h.2l5.6-5.4 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.1l5.6-5.4 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.7-5.3 5.4 5.4h.2l5.6-5.4 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.1l5.7-5.4 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.1l5.6-5.4 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.7-5.3 5.4 5.3 5.6-5.3 5.5 5.4V0H-.2v5.8z\"></path>\n</svg>",
+      "name": "svg-3"
+    },
+    {
+      "id": "528ce48ad2dd6f52",
+      "markup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1800 5.8\" preserveAspectRatio=\"none\">\n  <path class=\"elementor-shape-fill\" d=\"M5.4.4l5.4 5.3L16.5.4l5.4 5.3L27.5.4 33 5.7 38.6.4l5.5 5.4h.1L49.9.4l5.4 5.3L60.9.4l5.5 5.3L72 .4l5.5 5.3L83.1.4l5.4 5.3L94.1.4l5.5 5.4h.2l5.6-5.4 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.2l5.6-5.4 5.4 5.3L161 .4l5.4 5.3L172 .4l5.5 5.3 5.6-5.3 5.4 5.3 5.7-5.3 5.4 5.4h.2l5.6-5.4 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.4h.2l5.6-5.4 5.5 5.3L261 .4l5.4 5.3L272 .4l5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.1l5.7-5.4 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.7-5.3 5.4 5.4h.2l5.6-5.4 5.5 5.3L361 .4l5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.1l5.7-5.4 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.1l5.6-5.4 5.5 5.3L461 .4l5.5 5.3 5.6-5.3 5.4 5.3 5.7-5.3 5.4 5.3 5.6-5.3 5.5 5.4h.2l5.6-5.4 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.1L550 .4l5.4 5.3L561 .4l5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.4h.2l5.6-5.4 5.5 5.3 5.6-5.3 5.4 5.3 5.7-5.3 5.4 5.3 5.6-5.3 5.5 5.4h.2L650 .4l5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.4h.2l5.6-5.4 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.4h.2L750 .4l5.5 5.3 5.6-5.3 5.4 5.3 5.7-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.1l5.7-5.4 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.4h.2L850 .4l5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.2l5.6-5.4 5.4 5.3 5.7-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.1l5.7-5.4 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.4h.2l5.6-5.4 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.2l5.6-5.4 5.4 5.3 5.7-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.4h.2l5.6-5.4 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.4h.2l5.6-5.4 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.1l5.7-5.4 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.4h.2l5.6-5.4 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.2l5.6-5.4 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.1l5.7-5.4 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.4h.2l5.6-5.4 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.2l5.6-5.4 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.7-5.3 5.4 5.4h.2l5.6-5.4 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.4h.2l5.6-5.4 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.1l5.6-5.4 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.7-5.3 5.4 5.4h.2l5.6-5.4 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.1l5.7-5.4 5.4 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.5 5.4h.1l5.6-5.4 5.5 5.3 5.6-5.3 5.5 5.3 5.6-5.3 5.4 5.3 5.7-5.3 5.4 5.3 5.6-5.3 5.5 5.4V0H-.2v5.8z\"></path>\n</svg>",
+      "name": "svg-4"
+    },
+    {
+      "id": "a4c7cf3e81d9b810",
+      "markup": "<svg style=\"display: none;\" class=\"e-font-icon-svg-symbols\"></svg>",
+      "name": "svg-5"
+    }
+  ],
+  "pageUrl": "https://web.archive.org/web/20260301201729/https://52hertzz.com/",
+  "summary": {
+    "byKind": {
+      "font": 4,
+      "image": 9,
+      "other": 4,
+      "script": 27,
+      "stylesheet": 27,
+      "video": 0
+    },
+    "inlineSvgCount": 5,
+    "totalCount": 71
+  }
+}

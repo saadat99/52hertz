@@ -1,0 +1,49 @@
+{
+  "key": "/98428-2",
+  "id": "345dc7921fdd48c6",
+  "captures": [
+    {
+      "timestamp": "20220428102043",
+      "original": "http://52hertzz.com/98428-2/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "FAU3UKQXJ3XRRN4BK4D57Y5APZDX43WV",
+      "length": "8432"
+    },
+    {
+      "timestamp": "20190730014212",
+      "original": "http://52hertzz.com:80/98428-2/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "MZB6ND4QN4AXN3C2OPWV5Y7AY3AQI7VR",
+      "length": "9478"
+    }
+  ],
+  "status": "recovered",
+  "post": {
+    "title": "درک افراد از سخنان ما یکسان نیست",
+    "html": "<div class=\"entry-content clearfix\">\n<p>درک افراد از سخنان ما یکسان نیست<div><br/>هر کس در محدوده توانایی ذهنی خود حرف ما را فهم می کند. </div></p>\n</div>",
+    "text": "درک افراد از سخنان ما یکسان نیست\nهر کس در محدوده توانایی ذهنی خود حرف ما را فهم می کند.",
+    "dates": {
+      "published_time": "2019-07-25T18:29:28+00:00",
+      "modified_time": "2019-07-25T18:29:30+00:00"
+    },
+    "images": [],
+    "featured_image": "http://52hertzz.com/wp-content/uploads/2019/07/IMG_20190725_222659_205.jpg",
+    "tags": [
+      "arian rasouli",
+      "arian_x",
+      "آرین رسولی",
+      "استدلال",
+      "حکمت و فلسفه",
+      "منطق",
+      "منطق کاربردی"
+    ],
+    "original": "http://52hertzz.com/98428-2/",
+    "timestamp": "20220428102043",
+    "source": "https://web.archive.org/web/20220428102043/http://52hertzz.com/98428-2/",
+    "kind": "post"
+  },
+  "errors": [],
+  "raw": "recovery/raw/345dc7921fdd48c6-20220428102043.html"
+}

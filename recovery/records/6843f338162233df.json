@@ -1,0 +1,41 @@
+{
+  "key": "/hegelhistory",
+  "id": "6843f338162233df",
+  "captures": [
+    {
+      "timestamp": "20250319170136",
+      "original": "https://52hertzz.com/hegelhistory/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "RTKLBRJHVQW7MFULLN6SMPDCE2Q77S55",
+      "length": "14857"
+    },
+    {
+      "timestamp": "20240506152054",
+      "original": "http://52hertzz.com/hegelhistory/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "P3NUBJTPZHZE2TO33XLX7OUFOKKO4TAX",
+      "length": "11374"
+    }
+  ],
+  "status": "recovered",
+  "post": {
+    "title": "نگاه هگل به تاریخ ، جلسه دوم، فایل صوتی",
+    "html": "<div class=\"elementor-element elementor-element-98bacba elementor-widget elementor-widget-theme-post-content\" data-element_type=\"widget\" data-id=\"98bacba\" data-widget_type=\"theme-post-content.default\">\n<div class=\"elementor-widget-container\">\n<p>فلسفه تاریخ هگل از درسگفتار فلسفه تاریخ، جلسه دوم</p>\n<p>از سلسله درسگفتارهای فلسفه کاربردی </p>\n<p>آرین رسولی پژوهشگر فلسفه<br/>\n<!--[if lt IE 9]><script>document.createElement('audio');</script><![endif]-->\n<audio class=\"wp-audio-shortcode\" controls=\"controls\" id=\"audio-3879-1\" preload=\"none\" style=\"width: 100%;\"><source src=\"https://52hertzz.com/wp-content/uploads/2023/07/فلسفه-تاریخ-هگل،-آرین-رسولی-ج۲.m4a?_=1\" type=\"audio/mpeg\"/><a href=\"https://52hertzz.com/wp-content/uploads/2023/07/فلسفه-تاریخ-هگل،-آرین-رسولی-ج۲.m4a\">https://52hertzz.com/wp-content/uploads/2023/07/فلسفه-تاریخ-هگل،-آرین-رسولی-ج۲.m4a</a></audio></p>\n<p>لینک‌ جلسه اول درسگفتار فلسفه تاریخ؛ <a href=\"https://52hertzz.com/marxhistory/\">تاریخ از نگاه مارکس</a></p>\n</div>\n</div>",
+    "text": "فلسفه تاریخ هگل از درسگفتار فلسفه تاریخ، جلسه دوم\nاز سلسله درسگفتارهای فلسفه کاربردی\nآرین رسولی پژوهشگر فلسفه\nhttps://52hertzz.com/wp-content/uploads/2023/07/فلسفه-تاریخ-هگل،-آرین-رسولی-ج۲.m4a\nلینک‌ جلسه اول درسگفتار فلسفه تاریخ؛\nتاریخ از نگاه مارکس",
+    "dates": {
+      "published_time": "2023-07-01T19:45:13+03:30",
+      "modified_time": "2024-12-02T18:31:53+03:30"
+    },
+    "images": [],
+    "featured_image": "https://52hertzz.com/wp-content/uploads/2023/07/AddText_۰۷-۰۱-۰۷.۱۷.۱۰-759x1024.jpg",
+    "tags": [],
+    "original": "https://52hertzz.com/hegelhistory/",
+    "timestamp": "20250319170136",
+    "source": "https://web.archive.org/web/20250319170136/https://52hertzz.com/hegelhistory/",
+    "kind": "post"
+  },
+  "errors": [],
+  "raw": "recovery/raw/6843f338162233df-20250319170136.html"
+}

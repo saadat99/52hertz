@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.tools/
+recovery/raw/
+recovery/home-assets/
+recovery/duplicate-media/
+recovery/original-audio/
+recovery/*.log
+recovery/*.tmp
+recovery/*.html
+recovery/github-repository.json
+

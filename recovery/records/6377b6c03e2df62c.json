@@ -1,0 +1,21 @@
+{
+  "key": "/2020/02",
+  "id": "6377b6c03e2df62c",
+  "captures": [
+    {
+      "timestamp": "20200218090617",
+      "original": "http://52hertzz.com:80/2020/02/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "MZGN3OGG7XXKA6ZKFZM7R3IEH5P6SVWO",
+      "length": "3907"
+    }
+  ],
+  "status": "unresolved",
+  "errors": [
+    {
+      "timestamp": "20200218090617",
+      "error": "Article body too short for automatic recovery"
+    }
+  ]
+}

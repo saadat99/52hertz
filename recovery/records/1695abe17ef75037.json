@@ -1,0 +1,21 @@
+{
+  "key": "/enlghmnt",
+  "id": "1695abe17ef75037",
+  "captures": [
+    {
+      "timestamp": "20240515212714",
+      "original": "https://52hertzz.com/enlghmnt/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "K2VGFGOJBAFLHCGXSPROWQYAJKDCSHA3",
+      "length": "11680"
+    }
+  ],
+  "status": "unresolved",
+  "errors": [
+    {
+      "timestamp": "20240515212714",
+      "error": "508 Server Error: Loop Detected for url: https://web.archive.org/web/20230310142603id_/http://52hertzz.com/enlghmnt/"
+    }
+  ]
+}

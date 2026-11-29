@@ -1,0 +1,46 @@
+{
+  "key": "/politicsandmorality",
+  "id": "fe1c9600fea6b0c7",
+  "captures": [
+    {
+      "timestamp": "20240525041712",
+      "original": "https://52hertzz.com/politicsandmorality/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "7QX3PF2KRI5WOI6LZX5WV5GAQEEZ6JWO",
+      "length": "11792"
+    },
+    {
+      "timestamp": "20240507052325",
+      "original": "http://52hertzz.com/politicsandmorality/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "G6GVL4QOMNWLCVYL634TQYEODVJFVFAV",
+      "length": "11255"
+    }
+  ],
+  "status": "recovered",
+  "post": {
+    "title": "رابطه اخلاق و سیاست",
+    "html": "<div class=\"entry-content clearfix\">\n<p>رابطه اخلاق و سیاست<br/>\nفایل صوتی رابطه اخلاق و سیاست از سلسله درسگفتارهای فلسفه کاربردی، بخش فلسفه سیاسی.‌<br/>\nمدرس آرین رسولی پژوهشگر فلسفه و کیهان‌شناسی</p>\n<!--[if lt IE 9]><script>document.createElement('audio');</script><![endif]-->\n<audio class=\"wp-audio-shortcode\" controls=\"controls\" id=\"audio-3847-1\" preload=\"none\" style=\"width: 100%;\"><source src=\"https://52hertzz.com/wp-content/uploads/2023/05/سیاست-و-اخلاق_-آرین-رسولی.mp3?_=1\" type=\"audio/mpeg\"/><a href=\"https://52hertzz.com/wp-content/uploads/2023/05/سیاست-و-اخلاق_-آرین-رسولی.mp3\">https://52hertzz.com/wp-content/uploads/2023/05/سیاست-و-اخلاق_-آرین-رسولی.mp3</a></audio>\n<p>کانال تلگرام: <a href=\"https://telegram.me/arian_xboy\">اینجا</a></p>\n<p>اینستاگرام: arianrasouliii</p>\n</div>",
+    "text": "رابطه اخلاق و سیاست\nفایل صوتی رابطه اخلاق و سیاست از سلسله درسگفتارهای فلسفه کاربردی، بخش فلسفه سیاسی.‌\nمدرس آرین رسولی پژوهشگر فلسفه و کیهان‌شناسی\nhttps://52hertzz.com/wp-content/uploads/2023/05/سیاست-و-اخلاق_-آرین-رسولی.mp3\nکانال تلگرام:\nاینجا\nاینستاگرام: arianrasouliii",
+    "dates": {
+      "published_time": "2023-05-04T15:26:48+00:00"
+    },
+    "images": [],
+    "featured_image": "https://52hertzz.com/wp-content/uploads/2023/05/AddText_۰۵-۰۴-۰۶.۴۵.۲۲.jpg",
+    "tags": [
+      "اخلاق",
+      "درسگفتار",
+      "فلسفه",
+      "فلسفه سیاسی",
+      "فلسفه کاربردی"
+    ],
+    "original": "https://52hertzz.com/politicsandmorality/",
+    "timestamp": "20240525041712",
+    "source": "https://web.archive.org/web/20240525041712/https://52hertzz.com/politicsandmorality/",
+    "kind": "post"
+  },
+  "errors": [],
+  "raw": "recovery/raw/fe1c9600fea6b0c7-20240525041712.html"
+}

@@ -1,0 +1,47 @@
+{
+  "key": "/ebtazaleshar",
+  "id": "d71d9dd7d168a110",
+  "captures": [
+    {
+      "timestamp": "20240515181314",
+      "original": "https://52hertzz.com/ebtazaleshar/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "53HABO5KOKPVCSN3QXTYTKWPGZABMJRA",
+      "length": "12315"
+    },
+    {
+      "timestamp": "20240502002216",
+      "original": "http://52hertzz.com/ebtazaleshar/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "TRM2V53A5Y6IAI3X7Q7E2WZ3MZHLGT7F",
+      "length": "11840"
+    }
+  ],
+  "status": "recovered",
+  "post": {
+    "title": "ابتذال شر (فایل صوتی)",
+    "html": "<div class=\"entry-content clearfix\">\n<h2>ابتذال شر</h2>\n<p>ایده هانا آرنت و ماجرای آیشمن در اورشلیم<br/>\nاز سلسله درسگفتار فلسفه کاربردی- بخش <a href=\"https://fa.wikipedia.org/wiki/%D9%81%D9%84%D8%B3%D9%81%D9%87_%D8%B3%DB%8C%D8%A7%D8%B3%DB%8C\">فلسفه سیاسی</a></p>\n<p><a href=\"https://52hertzz.com/\">آرین رسولی</a> پژوهشگر فلسفه و نویسنده</p>\n<!--[if lt IE 9]><script>document.createElement('audio');</script><![endif]-->\n<audio class=\"wp-audio-shortcode\" controls=\"controls\" id=\"audio-3869-1\" preload=\"none\" style=\"width: 100%;\"><source src=\"https://52hertzz.com/wp-content/uploads/2023/06/ابتذال-شر_دکتر-آرین-رسولی.mp3?_=1\" type=\"audio/mpeg\"/><a href=\"https://52hertzz.com/wp-content/uploads/2023/06/ابتذال-شر_دکتر-آرین-رسولی.mp3\">https://52hertzz.com/wp-content/uploads/2023/06/ابتذال-شر_دکتر-آرین-رسولی.mp3</a></audio>\n</div>",
+    "text": "ابتذال شر\nایده هانا آرنت و ماجرای آیشمن در اورشلیم\nاز سلسله درسگفتار فلسفه کاربردی- بخش\nفلسفه سیاسی\nآرین رسولی\nپژوهشگر فلسفه و نویسنده\nhttps://52hertzz.com/wp-content/uploads/2023/06/ابتذال-شر_دکتر-آرین-رسولی.mp3",
+    "dates": {
+      "published_time": "2023-06-10T19:10:48+00:00",
+      "modified_time": "2024-04-11T20:22:57+00:00"
+    },
+    "images": [],
+    "featured_image": "https://52hertzz.com/wp-content/uploads/2023/06/AddText_۰۶-۱۰-۰۴.۰۸.۲۶.jpg",
+    "tags": [
+      "ابتذال شر",
+      "درسگفتار",
+      "درسگفتار فلسفه کاربردی",
+      "فلسفه سیاسی",
+      "هانا آرنت"
+    ],
+    "original": "https://52hertzz.com/ebtazaleshar/",
+    "timestamp": "20240515181314",
+    "source": "https://web.archive.org/web/20240515181314/https://52hertzz.com/ebtazaleshar/",
+    "kind": "post"
+  },
+  "errors": [],
+  "raw": "recovery/raw/d71d9dd7d168a110-20240515181314.html"
+}

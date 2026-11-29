@@ -1,0 +1,41 @@
+{
+  "key": "/toynbee",
+  "id": "8b4110042310ec50",
+  "captures": [
+    {
+      "timestamp": "20250318092335",
+      "original": "https://52hertzz.com/toynbee/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "KTQLJCXHGCGDKR766ES23ERFW5JDL7YH",
+      "length": "14872"
+    },
+    {
+      "timestamp": "20230719161928",
+      "original": "http://52hertzz.com/toynbee/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "BYXIBOYR7ZAIOVKYTP42GTEV776DBCAM",
+      "length": "9656"
+    }
+  ],
+  "status": "recovered",
+  "post": {
+    "title": "تاریخ از نگاه توینبی فایل صوتی",
+    "html": "<div class=\"elementor-element elementor-element-98bacba elementor-widget elementor-widget-theme-post-content\" data-element_type=\"widget\" data-id=\"98bacba\" data-widget_type=\"theme-post-content.default\">\n<div class=\"elementor-widget-container\">\n<p>درسگفتار فلسفه تاریخ -جلسه سوم- فلسفه نظری تاریخ؛ توینبی</p>\n<p>از سلسله جلسات فلسفه کاربردی </p>\n<p><!--[if lt IE 9]><script>document.createElement('audio');</script><![endif]-->\n<audio class=\"wp-audio-shortcode\" controls=\"controls\" id=\"audio-3889-1\" preload=\"none\" style=\"width: 100%;\"><source src=\"https://52hertzz.com/wp-content/uploads/2023/07/share_667703450491621789.m4a?_=1\" type=\"audio/mpeg\"/><a href=\"https://52hertzz.com/wp-content/uploads/2023/07/share_667703450491621789.m4a\">https://52hertzz.com/wp-content/uploads/2023/07/share_667703450491621789.m4a</a></audio><br/>\n مدرس : آرین رسولی پژوهشگر و نویسنده (فلسفه و کیهانشناسی)</p>\n<p>جلسات قبلی؛ <a href=\"https://52hertzz.com/marxhistory/\">جلسه اول درسگفتار</a></p>\n<p><a href=\"https://52hertzz.com/hegelhistory/\">جلسه دوم درسگفتار</a></p>\n</div>\n</div>",
+    "text": "درسگفتار فلسفه تاریخ -جلسه سوم- فلسفه نظری تاریخ؛ توینبی\nاز سلسله جلسات فلسفه کاربردی\nhttps://52hertzz.com/wp-content/uploads/2023/07/share_667703450491621789.m4a\nمدرس : آرین رسولی پژوهشگر و نویسنده (فلسفه و کیهانشناسی)\nجلسات قبلی؛\nجلسه اول درسگفتار\nجلسه دوم درسگفتار",
+    "dates": {
+      "published_time": "2023-07-09T16:12:13+03:30",
+      "modified_time": "2024-12-02T18:31:52+03:30"
+    },
+    "images": [],
+    "featured_image": "https://52hertzz.com/wp-content/uploads/2023/07/AddText_۰۷-۰۶-۰۸.۳۴.۱۸-1-614x1024.jpg",
+    "tags": [],
+    "original": "https://52hertzz.com/toynbee/",
+    "timestamp": "20250318092335",
+    "source": "https://web.archive.org/web/20250318092335/https://52hertzz.com/toynbee/",
+    "kind": "post"
+  },
+  "errors": [],
+  "raw": "recovery/raw/8b4110042310ec50-20250318092335.html"
+}

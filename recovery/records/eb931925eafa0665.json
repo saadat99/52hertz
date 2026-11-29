@@ -1,0 +1,49 @@
+{
+  "key": "/dostoevsky",
+  "id": "eb931925eafa0665",
+  "captures": [
+    {
+      "timestamp": "20250807053531",
+      "original": "https://52hertzz.com/dostoevsky/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "NGO6G6TMV3SODDGUIEFBZS27HFX6IED3",
+      "length": "13067"
+    },
+    {
+      "timestamp": "20240507164628",
+      "original": "http://52hertzz.com/dostoevsky/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "7PA7HVGUZNPRVRJFSN5E3K5KORTSYOJV",
+      "length": "11517"
+    },
+    {
+      "timestamp": "20230310140715",
+      "original": "http://52hertzz.com/dostoevsky/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "5S5MTVCRIANEWEW65FNIWXTTNVFOCIGU",
+      "length": "14885"
+    }
+  ],
+  "status": "recovered",
+  "post": {
+    "title": "فایل صوتی گفتگو در باب داستایفسکی",
+    "html": "<div class=\"elementor-element elementor-element-98bacba elementor-widget elementor-widget-theme-post-content\" data-element_type=\"widget\" data-id=\"98bacba\" data-widget_type=\"theme-post-content.default\">\n<div class=\"elementor-widget-container\">\n<p>این فایل صوتی بخش‌هایی ضبط شده از یک گفتگوی مجازی<span id=\"more-3824\"></span></p>\n<p> در باب داستایفسکی است که در چند بخش مختلف ضبط و به هم چسبانده شده است. شرحی از آرین رسولی درباره دیدگاه داستایفسکی در آثارش.</p>\n<!--[if lt IE 9]><script>document.createElement('audio');</script><![endif]-->\n<audio class=\"wp-audio-shortcode\" controls=\"controls\" id=\"audio-3824-1\" preload=\"none\" style=\"width: 100%;\"><source src=\"https://52hertzz.com/wp-content/uploads/2022/09/داستایفسکی-_-آرین-رسولی.mp3?_=1\" type=\"audio/mpeg\"/><a href=\"https://52hertzz.com/wp-content/uploads/2022/09/داستایفسکی-_-آرین-رسولی.mp3\">https://52hertzz.com/wp-content/uploads/2022/09/داستایفسکی-_-آرین-رسولی.mp3</a></audio>\n</div>\n</div>",
+    "text": "این فایل صوتی بخش‌هایی ضبط شده از یک گفتگوی مجازی\nدر باب داستایفسکی است که در چند بخش مختلف ضبط و به هم چسبانده شده است. شرحی از آرین رسولی درباره دیدگاه داستایفسکی در آثارش.\nhttps://52hertzz.com/wp-content/uploads/2022/09/داستایفسکی-_-آرین-رسولی.mp3",
+    "dates": {
+      "published_time": "2022-09-16T07:27:43+04:30",
+      "modified_time": "2024-12-02T18:31:58+03:30"
+    },
+    "images": [],
+    "featured_image": "https://52hertzz.com/wp-content/uploads/2022/09/AddText_۰۹-۱۶-۰۷.۲۳.۳۰-1024x1024.jpg",
+    "tags": [],
+    "original": "https://52hertzz.com/dostoevsky/",
+    "timestamp": "20250807053531",
+    "source": "https://web.archive.org/web/20250807053531/https://52hertzz.com/dostoevsky/",
+    "kind": "post"
+  },
+  "errors": [],
+  "raw": "recovery/raw/eb931925eafa0665-20250807053531.html"
+}

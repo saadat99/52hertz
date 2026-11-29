@@ -1,0 +1,38 @@
+{
+  "key": "/culturallag",
+  "id": "d435d84f33b10e97",
+  "captures": [
+    {
+      "timestamp": "20240507221002",
+      "original": "http://52hertzz.com/culturallag/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "FIPVWM3KNO3WDLX2P4RHBC3B6JW2YNI3",
+      "length": "11268"
+    }
+  ],
+  "status": "recovered",
+  "post": {
+    "title": "تاخر فرهنگی و ابرمسئله ایران فایل صوتی",
+    "html": "<div class=\"entry-content clearfix\">\n<h2>تاخر فرهنگی و ابرمسئله ایران</h2>\n<p>مدرنیسم ابرمسئله<br/>\nاز درسگفتار فلسفه کاربردی – فلسفه سیاسی فایل صوتی<br/>\nبرگزار شدا در کلاب جنبش سبز در کلاب هاوس<br/>\nمدرس <a href=\"http://52hertzz.com/\">آرین رسولی</a> پزوهشگر<a href=\"https://fa.wikipedia.org/wiki/%D8%AA%D8%A3%D8%AE%D8%B1_%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C\"> فلسفه</a> و نویسنده</p>\n<!--[if lt IE 9]><script>document.createElement('audio');</script><![endif]-->\n<audio class=\"wp-audio-shortcode\" controls=\"controls\" id=\"audio-3864-1\" preload=\"none\" style=\"width: 100%;\"><source src=\"http://52hertzz.com/wp-content/uploads/2023/06/تآخر-فرهنگی-و-ابرمسئله-ایران.mp3?_=1\" type=\"audio/mpeg\"/><a href=\"http://52hertzz.com/wp-content/uploads/2023/06/تآخر-فرهنگی-و-ابرمسئله-ایران.mp3\">http://52hertzz.com/wp-content/uploads/2023/06/تآخر-فرهنگی-و-ابرمسئله-ایران.mp3</a></audio>\n</div>",
+    "text": "تاخر فرهنگی و ابرمسئله ایران\nمدرنیسم ابرمسئله\nاز درسگفتار فلسفه کاربردی – فلسفه سیاسی فایل صوتی\nبرگزار شدا در کلاب جنبش سبز در کلاب هاوس\nمدرس\nآرین رسولی\nپزوهشگر\nفلسفه\nو نویسنده\nhttp://52hertzz.com/wp-content/uploads/2023/06/تآخر-فرهنگی-و-ابرمسئله-ایران.mp3",
+    "dates": {
+      "published_time": "2023-06-08T20:01:40+00:00",
+      "modified_time": "2024-04-11T20:25:48+00:00"
+    },
+    "images": [],
+    "featured_image": "http://52hertzz.com/wp-content/uploads/2023/06/AddText_۰۶-۰۷-۰۶.۱۸.۰۴.jpg",
+    "tags": [
+      "تاخر فرهنگی",
+      "فیل مدرنیسم",
+      "مدرنیسم",
+      "ویلیام آگبرن"
+    ],
+    "original": "http://52hertzz.com/culturallag/",
+    "timestamp": "20240507221002",
+    "source": "https://web.archive.org/web/20240507221002/http://52hertzz.com/culturallag/",
+    "kind": "post"
+  },
+  "errors": [],
+  "raw": "recovery/raw/d435d84f33b10e97-20240507221002.html"
+}
